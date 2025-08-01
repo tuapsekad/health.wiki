@@ -1,1 +1,1 @@
-Welcome to the health wiki!
+Добро пожаловать в wiki о здоровье
